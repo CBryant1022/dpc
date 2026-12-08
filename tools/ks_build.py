@@ -127,7 +127,7 @@ for mesh in J['meshes']:
         if 'r' in R:
             pb['metallicRoughnessTexture'] = tinfo(tex('mr', R['r']), rep, rot); pb['roughnessFactor'] = 1.0; pb['metallicFactor'] = 0.0
         if 'n' in R:
-            m['normalTexture'] = dict(tinfo(tex('n', R['n']), rep, rot), scale=1.0)
+            m['normalTexture'] = dict(tinfo(tex('n', R['n']), rep, rot), scale=float(R.get('nscale', 1.0)))
         print(f"{mesh['name']:8s} -> {m['name']:28s} rep=({rep[0]:.1f},{rep[1]:.1f}) rot={rot}")
 
 for nd in J['nodes']:

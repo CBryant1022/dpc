@@ -8,130 +8,157 @@
   "鞋头": {
    "rename": "upper__vamp",
    "n": "8 oz Canvas_Uncolored_NRM.jpg",
-   "r": "8 oz Canvas_Uncolored_ROUGH.jpg",
    "cm": [
-    2.5,
-    2.5
+    10,
+    10
    ],
    "color": [
-    228,
-    228,
-    214
-   ]
+    214,
+    214,
+    202
+   ],
+   "b": "canvas_detail.png",
+   "no_tint": true,
+   "nscale": 1.6,
+   "rough": 0.9
   },
   "鞋舌": {
    "rename": "upper__tongue",
    "n": "8 oz Canvas_Uncolored_NRM.jpg",
-   "r": "8 oz Canvas_Uncolored_ROUGH.jpg",
    "cm": [
-    2.5,
-    2.5
+    10,
+    10
    ],
    "color": [
-    228,
-    228,
-    214
-   ]
+    214,
+    214,
+    202
+   ],
+   "b": "canvas_detail.png",
+   "no_tint": true,
+   "nscale": 1.6,
+   "rough": 0.9
   },
   "鞋羽外": {
    "rename": "upper__quarter_lateral",
    "n": "8 oz Canvas_Uncolored_NRM.jpg",
-   "r": "8 oz Canvas_Uncolored_ROUGH.jpg",
    "cm": [
-    2.5,
-    2.5
+    10,
+    10
    ],
    "color": [
-    228,
-    228,
-    214
-   ]
+    214,
+    214,
+    202
+   ],
+   "b": "canvas_detail.png",
+   "no_tint": true,
+   "nscale": 1.6,
+   "rough": 0.9
   },
   "鞋羽内": {
    "rename": "upper__quarter_medial",
    "n": "8 oz Canvas_Uncolored_NRM.jpg",
-   "r": "8 oz Canvas_Uncolored_ROUGH.jpg",
    "cm": [
-    2.5,
-    2.5
+    10,
+    10
    ],
    "color": [
-    228,
-    228,
-    214
-   ]
+    214,
+    214,
+    202
+   ],
+   "b": "canvas_detail.png",
+   "no_tint": true,
+   "nscale": 1.6,
+   "rough": 0.9
   },
   "后吊": {
    "rename": "upper__heel_pull",
    "n": "8 oz Canvas_Uncolored_NRM.jpg",
-   "r": "8 oz Canvas_Uncolored_ROUGH.jpg",
    "cm": [
-    1.5,
-    1.5
+    6,
+    6
    ],
    "color": [
-    228,
-    228,
-    214
-   ]
+    214,
+    214,
+    202
+   ],
+   "b": "canvas_detail.png",
+   "no_tint": true,
+   "nscale": 1.6,
+   "rough": 0.9
   },
   "鞋舌吊": {
    "rename": "upper__tongue_pull",
    "n": "8 oz Canvas_Uncolored_NRM.jpg",
-   "r": "8 oz Canvas_Uncolored_ROUGH.jpg",
    "cm": [
-    1.5,
-    1.5
+    6,
+    6
    ],
    "color": [
-    228,
-    228,
-    214
-   ]
+    214,
+    214,
+    202
+   ],
+   "b": "canvas_detail.png",
+   "no_tint": true,
+   "nscale": 1.6,
+   "rough": 0.9
   },
   "鞋羽滚边": {
    "rename": "upper__binding_quarter",
    "n": "8 oz Canvas_Uncolored_NRM.jpg",
-   "r": "8 oz Canvas_Uncolored_ROUGH.jpg",
    "cm": [
-    1.5,
-    1.5
+    6,
+    6
    ],
    "color": [
-    228,
-    228,
-    214
+    214,
+    214,
+    202
    ],
-   "drop_base": true
+   "drop_base": true,
+   "b": "canvas_detail.png",
+   "no_tint": true,
+   "nscale": 1.6,
+   "rough": 0.9
   },
   "鞋舌滚边": {
    "rename": "upper__binding_tongue",
    "n": "8 oz Canvas_Uncolored_NRM.jpg",
-   "r": "8 oz Canvas_Uncolored_ROUGH.jpg",
    "cm": [
-    1.5,
-    1.5
+    6,
+    6
    ],
    "color": [
-    228,
-    228,
-    214
+    214,
+    214,
+    202
    ],
-   "drop_base": true
+   "drop_base": true,
+   "b": "canvas_detail.png",
+   "no_tint": true,
+   "nscale": 1.6,
+   "rough": 0.9
   },
   "鞋带": {
    "rename": "upper__laces",
    "n": "YX-9814-A_NRM.jpg",
    "r": "YX-9814-A_ROUGH.jpg",
    "cm": [
-    1,
-    1
+    1.2,
+    1.2
    ],
    "color": [
-    236,
-    234,
-    222
-   ]
+    222,
+    220,
+    208
+   ],
+   "nscale": 2.0,
+   "b": "lace_detail.png",
+   "no_tint": true
   },
   "鞋眼内": {
    "rename": "eyelet_medial"
@@ -189,114 +216,154 @@
   },
   "鞋舌吊车线": {
    "rename": "stitch__tongue_pull",
-   "drop_n": true,
    "rough": 0.8,
    "color": [
-    228,
-    228,
-    214
-   ]
+    214,
+    214,
+    200
+   ],
+   "n": "Stitch_NRM.png",
+   "cm": [
+    0.35,
+    0.35
+   ],
+   "nscale": 1.5
   },
   "后吊车线": {
    "rename": "stitch__heel_pull",
-   "drop_n": true,
    "rough": 0.8,
    "color": [
-    228,
-    228,
-    214
-   ]
+    214,
+    214,
+    200
+   ],
+   "n": "Stitch_NRM.png",
+   "cm": [
+    0.35,
+    0.35
+   ],
+   "nscale": 1.5
   },
   "鞋羽滚边车线": {
    "rename": "stitch__quarter_binding",
-   "drop_n": true,
    "rough": 0.8,
    "color": [
-    228,
-    228,
-    214
-   ]
+    214,
+    214,
+    200
+   ],
+   "n": "Stitch_NRM.png",
+   "cm": [
+    0.35,
+    0.35
+   ],
+   "nscale": 1.5
   },
   "鞋羽里内车线": {
    "rename": "stitch__lining_eyestay_medial",
-   "drop_n": true,
    "rough": 0.8,
    "color": [
-    228,
-    228,
-    214
-   ]
+    214,
+    214,
+    200
+   ],
+   "n": "Stitch_NRM.png",
+   "cm": [
+    0.35,
+    0.35
+   ],
+   "nscale": 1.5
   },
   "鞋羽里外车线": {
    "rename": "stitch__lining_eyestay_lateral",
-   "drop_n": true,
    "rough": 0.8,
    "color": [
-    228,
-    228,
-    214
-   ]
+    214,
+    214,
+    200
+   ],
+   "n": "Stitch_NRM.png",
+   "cm": [
+    0.35,
+    0.35
+   ],
+   "nscale": 1.5
   },
   "鞋舌滚边车线": {
    "rename": "stitch__tongue_binding",
-   "drop_n": true,
    "rough": 0.8,
    "color": [
-    228,
-    228,
-    214
-   ]
+    214,
+    214,
+    200
+   ],
+   "n": "Stitch_NRM.png",
+   "cm": [
+    0.35,
+    0.35
+   ],
+   "nscale": 1.5
   },
   "鞋羽外车线": {
    "rename": "stitch__quarter_lateral",
-   "drop_n": true,
    "rough": 0.8,
    "color": [
-    228,
-    228,
-    214
-   ]
+    214,
+    214,
+    200
+   ],
+   "n": "Stitch_NRM.png",
+   "cm": [
+    0.35,
+    0.35
+   ],
+   "nscale": 1.5
   },
   "鞋羽内车线": {
    "rename": "stitch__quarter_medial",
-   "drop_n": true,
    "rough": 0.8,
    "color": [
-    228,
-    228,
-    214
-   ]
+    214,
+    214,
+    200
+   ],
+   "n": "Stitch_NRM.png",
+   "cm": [
+    0.35,
+    0.35
+   ],
+   "nscale": 1.5
   },
   "内沿条": {
    "rename": "trim__inner",
    "color": [
-    228,
-    228,
-    214
+    220,
+    220,
+    206
    ]
   },
   "沿条外": {
    "rename": "沿條_outer",
    "color": [
-    228,
-    228,
-    214
+    220,
+    220,
+    206
    ]
   },
   "后跟标": {
    "rename": "後跟標",
    "color": [
-    228,
-    228,
-    214
+    220,
+    220,
+    206
    ]
   },
   "前包片": {
    "rename": "bumper_cap",
    "color": [
-    228,
-    228,
-    214
+    220,
+    220,
+    206
    ]
   },
   "前护片": {
@@ -308,9 +375,9 @@
     2.4
    ],
    "color": [
-    228,
-    228,
-    214
+    220,
+    220,
+    206
    ]
   },
   "大底": {
