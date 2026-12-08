@@ -1,0 +1,333 @@
+{
+ "tdir": "$WORK/ksp",
+ "drop": [
+  "Insole Light"
+ ],
+ "maxpx": 1024,
+ "parts": {
+  "鞋头": {
+   "rename": "upper__vamp",
+   "n": "8 oz Canvas_Uncolored_NRM.jpg",
+   "r": "8 oz Canvas_Uncolored_ROUGH.jpg",
+   "cm": [
+    2.5,
+    2.5
+   ],
+   "color": [
+    228,
+    228,
+    214
+   ]
+  },
+  "鞋舌": {
+   "rename": "upper__tongue",
+   "n": "8 oz Canvas_Uncolored_NRM.jpg",
+   "r": "8 oz Canvas_Uncolored_ROUGH.jpg",
+   "cm": [
+    2.5,
+    2.5
+   ],
+   "color": [
+    228,
+    228,
+    214
+   ]
+  },
+  "鞋羽外": {
+   "rename": "upper__quarter_lateral",
+   "n": "8 oz Canvas_Uncolored_NRM.jpg",
+   "r": "8 oz Canvas_Uncolored_ROUGH.jpg",
+   "cm": [
+    2.5,
+    2.5
+   ],
+   "color": [
+    228,
+    228,
+    214
+   ]
+  },
+  "鞋羽内": {
+   "rename": "upper__quarter_medial",
+   "n": "8 oz Canvas_Uncolored_NRM.jpg",
+   "r": "8 oz Canvas_Uncolored_ROUGH.jpg",
+   "cm": [
+    2.5,
+    2.5
+   ],
+   "color": [
+    228,
+    228,
+    214
+   ]
+  },
+  "后吊": {
+   "rename": "upper__heel_pull",
+   "n": "8 oz Canvas_Uncolored_NRM.jpg",
+   "r": "8 oz Canvas_Uncolored_ROUGH.jpg",
+   "cm": [
+    1.5,
+    1.5
+   ],
+   "color": [
+    228,
+    228,
+    214
+   ]
+  },
+  "鞋舌吊": {
+   "rename": "upper__tongue_pull",
+   "n": "8 oz Canvas_Uncolored_NRM.jpg",
+   "r": "8 oz Canvas_Uncolored_ROUGH.jpg",
+   "cm": [
+    1.5,
+    1.5
+   ],
+   "color": [
+    228,
+    228,
+    214
+   ]
+  },
+  "鞋羽滚边": {
+   "rename": "upper__binding_quarter",
+   "n": "8 oz Canvas_Uncolored_NRM.jpg",
+   "r": "8 oz Canvas_Uncolored_ROUGH.jpg",
+   "cm": [
+    1.5,
+    1.5
+   ],
+   "color": [
+    228,
+    228,
+    214
+   ],
+   "drop_base": true
+  },
+  "鞋舌滚边": {
+   "rename": "upper__binding_tongue",
+   "n": "8 oz Canvas_Uncolored_NRM.jpg",
+   "r": "8 oz Canvas_Uncolored_ROUGH.jpg",
+   "cm": [
+    1.5,
+    1.5
+   ],
+   "color": [
+    228,
+    228,
+    214
+   ],
+   "drop_base": true
+  },
+  "鞋带": {
+   "rename": "upper__laces",
+   "n": "YX-9814-A_NRM.jpg",
+   "r": "YX-9814-A_ROUGH.jpg",
+   "cm": [
+    1,
+    1
+   ],
+   "color": [
+    236,
+    234,
+    222
+   ]
+  },
+  "鞋眼内": {
+   "rename": "eyelet_medial"
+  },
+  "鞋眼外": {
+   "rename": "eyelet_lateral"
+  },
+  "中底": {
+   "rename": "inside__sockliner",
+   "b": "113098_BASE.png",
+   "n": "113098_NRM.png",
+   "r": "113098_ROUGH.png",
+   "cm": [
+    2,
+    2
+   ],
+   "no_trans": true
+  },
+  "鞋羽里外": {
+   "rename": "inside__eyestay_lining_lateral",
+   "b": "113098_BASE.png",
+   "n": "113098_NRM.png",
+   "r": "113098_ROUGH.png",
+   "cm": [
+    2,
+    2
+   ],
+   "no_trans": true,
+   "color": [
+    245,
+    243,
+    234
+   ],
+   "no_tint": true
+  },
+  "鞋羽里内": {
+   "rename": "inside__eyestay_lining_medial",
+   "b": "113098_BASE.png",
+   "n": "113098_NRM.png",
+   "r": "113098_ROUGH.png",
+   "cm": [
+    2,
+    2
+   ],
+   "no_trans": true,
+   "color": [
+    245,
+    243,
+    234
+   ],
+   "no_tint": true
+  },
+  "鞋舌里": {
+   "rename": "inside__tongue_lining"
+  },
+  "鞋舌吊车线": {
+   "rename": "stitch__tongue_pull",
+   "drop_n": true,
+   "rough": 0.8,
+   "color": [
+    228,
+    228,
+    214
+   ]
+  },
+  "后吊车线": {
+   "rename": "stitch__heel_pull",
+   "drop_n": true,
+   "rough": 0.8,
+   "color": [
+    228,
+    228,
+    214
+   ]
+  },
+  "鞋羽滚边车线": {
+   "rename": "stitch__quarter_binding",
+   "drop_n": true,
+   "rough": 0.8,
+   "color": [
+    228,
+    228,
+    214
+   ]
+  },
+  "鞋羽里内车线": {
+   "rename": "stitch__lining_eyestay_medial",
+   "drop_n": true,
+   "rough": 0.8,
+   "color": [
+    228,
+    228,
+    214
+   ]
+  },
+  "鞋羽里外车线": {
+   "rename": "stitch__lining_eyestay_lateral",
+   "drop_n": true,
+   "rough": 0.8,
+   "color": [
+    228,
+    228,
+    214
+   ]
+  },
+  "鞋舌滚边车线": {
+   "rename": "stitch__tongue_binding",
+   "drop_n": true,
+   "rough": 0.8,
+   "color": [
+    228,
+    228,
+    214
+   ]
+  },
+  "鞋羽外车线": {
+   "rename": "stitch__quarter_lateral",
+   "drop_n": true,
+   "rough": 0.8,
+   "color": [
+    228,
+    228,
+    214
+   ]
+  },
+  "鞋羽内车线": {
+   "rename": "stitch__quarter_medial",
+   "drop_n": true,
+   "rough": 0.8,
+   "color": [
+    228,
+    228,
+    214
+   ]
+  },
+  "内沿条": {
+   "rename": "trim__inner",
+   "color": [
+    228,
+    228,
+    214
+   ]
+  },
+  "沿条外": {
+   "rename": "沿條_outer",
+   "color": [
+    228,
+    228,
+    214
+   ]
+  },
+  "后跟标": {
+   "rename": "後跟標",
+   "color": [
+    228,
+    228,
+    214
+   ]
+  },
+  "前包片": {
+   "rename": "bumper_cap",
+   "color": [
+    228,
+    228,
+    214
+   ]
+  },
+  "前护片": {
+   "rename": "bumper",
+   "n": "Knurl_NRM.png",
+   "r": "Knurl_ROUGH.png",
+   "cm": [
+    2.4,
+    2.4
+   ],
+   "color": [
+    228,
+    228,
+    214
+   ]
+  },
+  "大底": {
+   "rename": "大底",
+   "color": [
+    182,
+    132,
+    96
+   ],
+   "drop_base": true,
+   "no_trans": true,
+   "n": "rubber_scratch_normal_1.png",
+   "cm": [
+    10,
+    10
+   ],
+   "rough": 0.85
+  }
+ }
+}
