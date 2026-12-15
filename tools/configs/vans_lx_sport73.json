@@ -83,7 +83,7 @@
     234
    ],
    "rough": 0.55,
-   "rename": "upper__quarter_overlay"
+   "rename": "upper__overlay"
   },
   "后包": {
    "n": "107852_NRM.png",
@@ -195,7 +195,7 @@
     226,
     220
    ],
-   "rename": "stitch__quarter_overlay"
+   "rename": "stitch__overlay"
   },
   "鞋舌车线": {
    "mean_color": false,
