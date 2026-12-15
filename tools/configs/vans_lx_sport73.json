@@ -391,8 +391,14 @@
   "后跟标": {
    "rename": "後跟標",
    "img": "$WORK/heel_label.png",
-   "rough": 0.5,
-   "no_trans": true
+   "rough": 0.45,
+   "no_trans": true,
+   "n": "heel_NRM.png",
+   "rep": [
+    1,
+    1
+   ],
+   "nscale": 1.0
   },
   "沿条": {
    "rename": "沿條_outer",
