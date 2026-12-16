@@ -20,7 +20,7 @@ def decal(mesh_name,newname,matname,png,rgb,off,uvsel=None):
     vs=np.unique(I);remap=-np.ones(len(P),int);remap[vs]=np.arange(len(vs))
     P2=P[vs]+N[vs]*off;F=remap[I]
     t=add_png(png)
-    J['materials'].append({'name':matname,'pbrMetallicRoughness':{'baseColorTexture':{'index':t},'baseColorFactor':[c/255 for c in rgb]+[1],'metallicFactor':0,'roughnessFactor':0.8},'alphaMode':'MASK','alphaCutoff':0.4})
+    J['materials'].append({'name':matname,'pbrMetallicRoughness':{'baseColorTexture':{'index':t},'baseColorFactor':[(c/255)**2.2 for c in rgb]+[1],'metallicFactor':0,'roughnessFactor':0.8},'alphaMode':'MASK','alphaCutoff':0.4})
     J['meshes'].append({'name':newname,'primitives':[{'attributes':{'POSITION':add(J,B,P2.astype(np.float32),'VEC3',target=34962),'NORMAL':add(J,B,N[vs].astype(np.float32),'VEC3',target=34962),'TEXCOORD_0':add(J,B,U[vs].astype(np.float32),'VEC2',target=34962)},'indices':add(J,B,F.astype(np.uint32).ravel(),'SCALAR',5125,34963),'material':len(J['materials'])-1}]})
     # node: copy transform of the node using the source mesh, attach to same parent
     ni=[i for i,n in enumerate(J['nodes']) if n.get('mesh')==mi][0];n=J['nodes'][ni]
@@ -30,6 +30,6 @@ def decal(mesh_name,newname,matname,png,rgb,off,uvsel=None):
     if par: par[0]['children'].append(k)
     else: J['scenes'][J.get('scene',0)]['nodes'].append(k)
     print(newname,len(vs),'verts',len(F),'tris')
-decal('中底','鞋墊logo','logo__sockliner','sockliner_logo.png',(38,38,38),0.02,uvsel=(0.0,0.30,0.30,0.70))
+decal('中底','鞋墊logo','logo__sockliner','sockliner_logo.png',(70,70,70),0.02,uvsel=(0.0,0.30,0.30,0.70))
 decal('鞋舌标','鞋舌標logo','logo__tongue','tongue_logo.png',(30,30,30),0.012)
 save(J,B,dst)

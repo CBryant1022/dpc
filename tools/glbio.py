@@ -5,10 +5,13 @@ def load(p):
 def rd(J,B,ai):
     a=J['accessors'][ai];v=J['bufferViews'][a['bufferView']]
     n={'SCALAR':1,'VEC2':2,'VEC3':3,'VEC4':4}[a['type']]
-    dt={5126:np.float32,5125:np.uint32,5123:np.uint16,5121:np.uint8}[a['componentType']];it=np.dtype(dt).itemsize
+    dt={5126:np.float32,5125:np.uint32,5123:np.uint16,5121:np.uint8,5122:np.int16,5120:np.int8}[a['componentType']];it=np.dtype(dt).itemsize
     st=v.get('byteStride',it*n)
     raw=np.frombuffer(bytes(B),np.uint8,st*(a['count']-1)+it*n,v.get('byteOffset',0)+a.get('byteOffset',0))
-    return np.ascontiguousarray(np.lib.stride_tricks.as_strided(raw,(a['count'],it*n),(st,1))).view(dt).reshape(-1,n)
+    out=np.ascontiguousarray(np.lib.stride_tricks.as_strided(raw,(a['count'],it*n),(st,1))).view(dt).reshape(-1,n)
+    if a.get('normalized') and dt!=np.float32:
+        out=np.maximum(out.astype(np.float32)/np.iinfo(dt).max,-1.0)
+    return out
 def add(J,B,arr,typ,ctype=5126,target=None):
     arr=np.ascontiguousarray(arr);
     while len(B)%4:B.append(0)
